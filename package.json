@@ -1,0 +1,28 @@
+{
+  "name": "promptforge-cc",
+  "version": "0.1.0",
+  "description": "A Claude Code hook that sharpens every prompt before Claude acts on it — adaptive depth, capability routing, learns your own commands, learning loop. Zero deps, zero API calls.",
+  "type": "module",
+  "bin": {
+    "promptforge-install": "install.mjs"
+  },
+  "scripts": {
+    "install-hook": "node install.mjs",
+    "uninstall-hook": "node install.mjs --uninstall",
+    "test": "node examples/smoke-test.mjs",
+    "distill": "node hooks/promptforge-distill.mjs"
+  },
+  "keywords": [
+    "claude-code", "claude", "anthropic", "prompt", "prompt-engineering",
+    "hook", "userpromptsubmit", "mcp", "ai", "developer-tools", "cli"
+  ],
+  "homepage": "https://github.com/marcohergi/promptforge#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/marcohergi/promptforge.git" },
+  "bugs": { "url": "https://github.com/marcohergi/promptforge/issues" },
+  "author": "Marco Hergi (https://marcohergi.com)",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "optionalDependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

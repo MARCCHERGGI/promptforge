@@ -1,0 +1,9 @@
+node_modules/
+*.log
+*.bak
+*.promptforge.bak
+.DS_Store
+# runtime state the hook writes (per-user, not shipped)
+promptforge/feedback.jsonl
+promptforge/lessons.txt
+.test-home/
