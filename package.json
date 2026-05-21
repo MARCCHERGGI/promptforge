@@ -16,9 +16,9 @@
     "claude-code", "claude", "anthropic", "prompt", "prompt-engineering",
     "hook", "userpromptsubmit", "mcp", "ai", "developer-tools", "cli"
   ],
-  "homepage": "https://github.com/marcohergi/promptforge#readme",
-  "repository": { "type": "git", "url": "git+https://github.com/marcohergi/promptforge.git" },
-  "bugs": { "url": "https://github.com/marcohergi/promptforge/issues" },
+  "homepage": "https://github.com/MARCCHERGGI/promptforge#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/MARCCHERGGI/promptforge.git" },
+  "bugs": { "url": "https://github.com/MARCCHERGGI/promptforge/issues" },
   "author": "Marco Hergi (https://marcohergi.com)",
   "license": "MIT",
   "engines": { "node": ">=18" },

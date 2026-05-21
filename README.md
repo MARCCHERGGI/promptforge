@@ -34,7 +34,7 @@ The key move: **it scales to ambiguity, not length.** Crisp prompts get a one-li
 ## Install (30 seconds)
 
 ```bash
-git clone https://github.com/marcohergi/promptforge.git
+git clone https://github.com/MARCCHERGGI/promptforge.git
 cd promptforge
 node install.mjs
 ```
@@ -89,8 +89,8 @@ node examples/smoke-test.mjs   # 7 cases: vague, crisp, autonomy, decision, dang
 
 <div align="center">
 
-Built by [Marco Hergi](https://marcohergi.com) · part of the [Shift AI](https://marcohergi.com) agent stack.
+Built solo by [Marco Hergi](https://marcohergi.com).
 
-If PromptForge saves you a round-trip, a ⭐ helps others find it.
+If PromptForge saves you a round-trip, a ⭐ helps the next person find it.
 
 </div>
